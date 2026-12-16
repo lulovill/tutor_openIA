@@ -1,0 +1,12 @@
+# Entorno virtual
+.api/
+
+# Variables privadas
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
